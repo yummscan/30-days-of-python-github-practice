@@ -1,0 +1,4 @@
+import requests
+response = requests.delete('http://127.0.0.1:5001/students/Asha')
+print(response.status_code)
+print(response.json())
